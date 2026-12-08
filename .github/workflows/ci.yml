@@ -371,7 +371,8 @@ jobs:
 
   learner-journey:
     name: Fresh learner browser and accessibility journey
-    runs-on: ubuntu-latest
+    # Playwright 1.51.1 cannot install Chromium on Ubuntu 26.04.
+    runs-on: ubuntu-24.04
     timeout-minutes: 25
     needs: [backend-fast, frontend-quality]
     env:
